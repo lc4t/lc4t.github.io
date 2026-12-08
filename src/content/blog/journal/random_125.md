@@ -22,7 +22,7 @@ postSlug: random_125
 
 ## 观察
 
-1. 无
+无
 
 ## Other
 

@@ -10,7 +10,7 @@ postSlug: random_119
 ## 系统
 
 1. 这周重新试用了 Google Edge Eloquent，作为一个 Google 系的 APP，优先支持的是 iOS；目前 Google Edge Eloquent 似乎是少有的本地模型优先的语音转录工具，马上要出 iOS 键盘了，希望能用
-2. 顺着就检查了 iOS 键盘，发现 voicenotes 也是支持输入法的，不过似乎持续 1min 就莫名奇妙中止了，好坑
+2. 顺着就检查了 iOS 键盘，发现 voicenotes 也是支持输入法的，不过似乎持续 1min 就莫名其妙中止了，好坑
 3. 目前语音输入最好用的还是 Typeless，似乎专门根据上下文做了专有名词的校验，但就只是跟 Agent 对话的话，其实各家工具也都够了，本来都能自适应的
 4. 那么什么时候使用语音呢？对准确性、排版格式要求不严格的时候，越临时和越需要灵感的时候
 
@@ -25,9 +25,9 @@ postSlug: random_119
 
 ## 观察
 
-1. Claude 虽然很不错，特别是 Agent 的水平，但是在信息搜集上还是差了 gemini 一些，本周决策要买 18Pro 的哪个版本，Claude Sonet5 给的结论是港版不能在 2 年后续期 AppleCare+，但是 gemini 说政策刚改现在可以了，去官网一查，还真是；
+1. Claude 虽然很不错，特别是 Agent 的水平，但是在信息搜集上还是差了 Gemini 一些，本周决策要买 18Pro 的哪个版本，Claude Sonnet 5 给的结论是港版不能在 2 年后续期 AppleCare+，但是 Gemini 说政策刚改现在可以了，去官网一查，还真是；
 
-   而且 Claude 也没给出 HSBC 的 HK APPStore 消费返现活动，没纳入考量。不过最终考虑到「在哪住就买哪版」的原则，买了国行，看看能不能把 2 个 esim 换成国内卡，出去玩的时候关闭 1 张 esim 来启用一张境外 sim 卡，回国再关闭 sim 启用 esim，如果可行的话，那就不用换卡了
+   而且 Claude 也没给出 HSBC 的 HK App Store 消费返现活动，没纳入考量。不过最终考虑到「在哪住就买哪版」的原则，买了国行，看看能不能把 2 个 esim 换成国内卡，出去玩的时候关闭 1 张 esim 来启用一张境外 sim 卡，回国再关闭 sim 启用 esim，如果可行的话，那就不用换卡了
 
 ## Other
 

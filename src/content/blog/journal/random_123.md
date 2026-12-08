@@ -13,7 +13,7 @@ postSlug: random_123
 
 ## 信息
 
-1. AppleStore HK 以旧换新不能到店直接给旧机，只能邮寄，而如果下班再去买往往顺丰都下班了，这时候，可以考虑香港机场 T1 7F J 航段的小顺丰窗口，可以收 Apple TradeIn 的件
+1. Apple Store HK 以旧换新不能到店直接给旧机，只能邮寄，而如果下班再去买往往顺丰都下班了，这时候，可以考虑香港机场 T1 7F J 行段的小顺丰窗口，可以收 Apple Trade In 的件
 
 ## 灵感
 
@@ -29,7 +29,7 @@ postSlug: random_123
 
 ## Other
 
-1. Poppin'Party 的 Live 体验太好了，从 IntroductioN 开场到 KizunaMusic ♪ 结尾，完美的设计，特别是我恰好是 IntroductioN 入坑的；现在当务之急是看下一场 Live 的票从哪里来了
-2. 3 天通宵 2 天，困的胸疼头疼，结果第一天就要开始卷了，有点无语了
+1. Poppin'Party 的 Live 体验太好了，从 Introduction 开场到 Kizuna Music♪ 结尾，完美的设计，特别是我恰好是 Introduction 入坑的；现在当务之急是看下一场 Live 的票从哪里来了
+2. 3 天通宵 2 天，困得胸疼头疼，结果第一天就要开始卷了，有点无语了
 3. 工作变相要写小时报，看起来是要谈谈未来了
-4. 博客更新了下 logo，增加了 QA 板块，去掉了没人看 Record 和 About
+4. 博客更新了下 logo，增加了 QA 板块，去掉了没人看的 Record 和 About
